@@ -1,0 +1,38 @@
+*   Trying 143.196.255.207...
+* TCP_NODELAY set
+* Connected to api.insee.fr (143.196.255.207) port 443 (#0)
+* ALPN, offering h2
+* ALPN, offering http/1.1
+* Cipher selection: ALL:!EXPORT:!EXPORT40:!EXPORT56:!aNULL:!LOW:!RC4:@STRENGTH
+* successfully set certificate verify locations:
+*   CAfile: /etc/pki/tls/certs/ca-bundle.crt
+  CApath: none
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES256-GCM-SHA384
+* ALPN, server did not agree to a protocol
+* Server certificate:
+*  subject: C=FR; L=PARIS; O=INS NAT STATISTIQUE ETUDES ECONOMIQUES; OU=0002 12002701600019; 2.5.4.97=NTRFR-12002701600019; CN=api.insee.fr; serialNumber=S8385003
+*  start date: Mar 16 20:51:49 2018 GMT
+*  expire date: Mar 15 20:51:49 2020 GMT
+*  issuer: C=FR; O=DHIMYOTIS; OU=0002 48146308100036; 2.5.4.97=NTRFR-48146308100036; CN=Certigna Services CA
+*  SSL certificate verify ok.
+> GET /entreprises/sirene/V3/siret/42408614800014 HTTP/1.1
+Host: api.insee.fr
+Accept: application/json
+Authorization: Bearer 18eaf328-1137-3d94-8054-6eeaf9bb5d0f
+
+< HTTP/1.1 200 
+< X-Frame-Options: SAMEORIGIN
+< Cache-Control: private
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET
+< Set-Cookie: INSEE=1644702474.20480.0000;secure; expires=Thu, 18-Apr-2019 09:11:24 GMT; path=/
+< Vary: Accept-Encoding
+< Expires: Thu, 01 Jan 1970 01:00:00 GMT
+< Access-Control-Allow-Headers: authorization,Access-Control-Allow-Origin,Content-Type,SOAPAction
+< Content-Type: application/json;charset=utf-8
+< Date: Thu, 18 Apr 2019 08:51:23 GMT
+< Transfer-Encoding: chunked
+< Set-Cookie: pdapimgateway=1846946570.22560.0000;secure; expires=Thu, 18-Apr-2019 09:11:24 GMT; path=/
+< Strict-Transport-Security: max-age=100000; includeSubDomains
+< 
+* Connection #0 to host api.insee.fr left intact
